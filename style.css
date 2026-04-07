@@ -1,0 +1,43 @@
+body {
+  font-family: Arial, sans-serif;
+  background: navy;
+  text-align: center;
+}
+
+.container {
+  background: teal;
+  padding: 20px;
+  width: 300px;
+  margin: 50px auto;
+  border-radius: 10px;
+}
+
+input {
+  margin: 5px;
+  padding: 8px;
+  width: 80%;
+}
+
+button {
+  margin: 5px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+li {
+  list-style: none;
+  padding: 10px;
+  margin: 5px 0;
+  background: #eee;
+  display: flex;
+  justify-content: space-between;
+}
+
+.purchased {
+  text-decoration: line-through;
+  background: #c8e6c9;
+}
+
+.actions button{
+  margin-left: 5px;
+}
